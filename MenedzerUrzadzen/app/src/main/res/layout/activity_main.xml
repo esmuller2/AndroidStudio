@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_blue"
+    android:padding="15dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/naglowek"
+        android:layout_gravity="center"
+        android:layout_margin="5dp"
+        android:textColor="@color/black"
+        android:textSize="36sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/autor"
+        android:layout_gravity="center"
+        android:layout_margin="5dp"
+        android:textColor="@color/black"
+        android:textSize="22sp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp">
+
+        <ImageView
+            android:id="@+id/imgPralka"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="0dp"
+            android:src="@drawable/pralka"/>
+
+        <TextView
+            android:id="@+id/tvPralka"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pralka"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@id/imgPralka"
+            android:textColor="@color/black"
+            android:layout_marginLeft="15dp"
+            android:textSize="25sp"/>
+
+        <EditText
+            android:id="@+id/etNumerProgramu"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_toEndOf="@id/imgPralka"
+            android:layout_marginLeft="15dp"
+            android:layout_below="@id/tvPralka"
+            android:background="@color/sky_blue"
+            android:textColorHint="@color/navy"
+            android:textColor="@color/navy"
+            android:inputType="number"
+            android:hint="Podaj nr prania (1-12)"/>
+
+        <Button
+            android:id="@+id/btnZatwierdz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgPralka"
+            android:layout_below="@id/etNumerProgramu"
+            android:text="Zatwierdź"
+            android:textColor="@color/white"
+            android:background="@drawable/przycisk"
+            android:layout_margin="10dp" />
+
+        <TextView
+            android:id="@+id/tvNumerPrania"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Numer prania: nie podano"
+            android:layout_gravity="center"
+            android:layout_marginLeft="15dp"
+            android:textColor="@color/black"
+            android:layout_toEndOf="@id/imgPralka"
+            android:layout_below="@id/btnZatwierdz"
+            android:textSize="15sp"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgOdkurzacz"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="0dp"
+            android:src="@drawable/odkurzacz"/>
+
+        <TextView
+            android:id="@+id/tvOdkurzacz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Odkurzacz"
+            android:textColor="@color/black"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@id/imgOdkurzacz"
+            android:layout_marginLeft="15dp"
+            android:textSize="25sp"/>
+
+        <Button
+            android:id="@+id/btnWlaczanieWylaczanie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgOdkurzacz"
+            android:layout_below="@id/tvOdkurzacz"
+            android:text="Włącz"
+            android:textColor="@color/white"
+            android:background="@drawable/przycisk"
+            android:layout_margin="10dp"/>
+
+        <TextView
+            android:id="@+id/tvWlaczonyWylaczony"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Odkurzacz: wyłączony"
+            android:layout_gravity="center"
+            android:layout_marginLeft="15dp"
+            android:textColor="@color/black"
+            android:layout_toEndOf="@id/imgOdkurzacz"
+            android:layout_below="@id/btnWlaczanieWylaczanie"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status: naładowany"
+            android:layout_gravity="center"
+            android:layout_marginLeft="15dp"
+            android:textColor="@color/black"
+            android:layout_toEndOf="@id/imgOdkurzacz"
+            android:layout_below="@id/tvWlaczonyWylaczony"
+            android:textSize="15sp"/>
+
+    </RelativeLayout>
+
+</LinearLayout>
