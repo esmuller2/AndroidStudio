@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="15dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Oblicz swoje BMI"
+        android:layout_gravity="center"
+        android:textSize="36sp"
+        android:layout_margin="15dp"
+        android:textFontWeight="700" />
+
+    <EditText
+        android:id="@+id/etWaga"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="number"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:hint="Waga (kg)"
+        android:background="@drawable/edit"/>
+
+    <EditText
+        android:id="@+id/etWzrost"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="number"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:hint="Wzrost (cm)"
+        android:background="@drawable/edit"/>
+
+    <Button
+        android:id="@+id/btnOblicz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OBLICZ BMI"
+        android:background="@drawable/btn"
+        android:layout_margin="10dp"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvObliczoneBMI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Twoje BMI: "
+        android:layout_gravity="center"
+        android:textSize="26sp"
+        android:layout_margin="15dp" />
+
+    <TextView
+        android:id="@+id/tvWaga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textSize="16sp"
+        android:layout_margin="15dp"
+        android:textFontWeight="700" />
+
+</LinearLayout>
