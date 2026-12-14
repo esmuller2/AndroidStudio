@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">KonfiguratorKomputera</string>
+    <string name="konfigurator_komputera">Konfigurator Komputera</string>
+    <string name="cena_podstawowa_2000_z">Cena podstawowa: 2000 zł</string>
+</resources>

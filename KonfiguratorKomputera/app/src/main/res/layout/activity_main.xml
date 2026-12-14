@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:layout_margin="25dp" >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/konfigurator_komputera"
+        android:layout_gravity="center"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="25dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cena_podstawowa_2000_z"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        android:layout_margin="10dp"/>
+
+    <CheckBox
+        android:id="@+id/cbRam"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dodatkowe 16GB RAM (+200zł)"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:layout_margin="10dp"/>
+
+    <CheckBox
+        android:id="@+id/cbSsd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dysk SSD 1 TB (+300zł)"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:layout_margin="10dp"/>
+
+    <CheckBox
+        android:id="@+id/cbKarta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lepsza karta graficzna (+800zł)"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:layout_margin="10dp"/>
+
+    <Switch
+        android:id="@+id/swMontaz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Montaż Komputera (+150zł)"
+        tools:ignore="UseSwitchCompatOrMaterialXml"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/btnOblicz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Oblicz Cenę"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:layout_margin="10dp"/>
+
+    <TextView
+        android:id="@+id/tvWynik"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_margin="10dp"
+        android:textSize="18sp"/>
+
+</LinearLayout>
