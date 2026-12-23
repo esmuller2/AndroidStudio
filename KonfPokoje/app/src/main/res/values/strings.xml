@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">KonfPokoje</string>
+    <string name="rezerwacja_hotelu">Rezerwacja hotelu</string>
+    <string name="rodzaj_pokoju">Rodzaj pokoju:</string>
+    <string name="rniadanie_30_z_noc">Śrniadanie (+ 30 zł / noc)</string>
+    <string name="podaj_liczb_nocy">Podaj liczbę nocy</string>
+    <string name="liczba_nocy">Liczba Nocy:</string>
+    <string name="oblicz_koszt">OBLICZ KOSZT</string>
+
+    <string-array name="spinnerElementy">
+        <item>Pokój jednoosobowy</item>
+        <item>Pokój dwuosobowy</item>
+        <item>Apartament</item>
+    </string-array>
+</resources>
