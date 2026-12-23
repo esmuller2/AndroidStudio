@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:layout_margin="25dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/konfigurator_rgb"
+        android:layout_gravity="center"
+        android:textSize="35sp"
+        android:textColor="@color/black"
+        android:layout_margin="15dp"/>
+
+    <View
+        android:id="@+id/vKolor"
+        android:layout_width="match_parent"
+        android:layout_height="150dp" />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/labelR"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Czerwony (R)"
+            android:textSize="20sp"
+            android:textColor="@color/red" />
+
+        <TextView
+            android:id="@+id/tvR"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="0"
+            android:textSize="20sp" />
+
+        <SeekBar
+            android:id="@+id/sbR"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/labelR"
+            android:layout_marginTop="8dp"
+            android:min="0"
+            android:max="255"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:progressDrawable="@drawable/custom_seekbar_track"
+            android:thumb="@drawable/custom_seekbar_thumb"
+            android:splitTrack="false"
+            android:thumbOffset="0dp" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/labelG"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zielony (G)"
+            android:textSize="20sp"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:id="@+id/tvG"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="0"
+            android:textSize="20sp" />
+
+        <SeekBar
+            android:id="@+id/sbG"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/labelG"
+            android:layout_marginTop="8dp"
+            android:min="0"
+            android:max="255"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:progressDrawable="@drawable/custom_seekbar_track"
+            android:thumb="@drawable/custom_seekbar_thumb"
+            android:splitTrack="false"
+            android:thumbOffset="0dp" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/labelB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Niebieski (B)"
+            android:textSize="20sp"
+            android:textColor="@color/blue" />
+
+        <TextView
+            android:id="@+id/tvB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="0"
+            android:textSize="20sp" />
+
+        <SeekBar
+            android:id="@+id/sbB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/labelB"
+            android:layout_marginTop="8dp"
+            android:min="0"
+            android:max="255"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:progressDrawable="@drawable/custom_seekbar_track"
+            android:thumb="@drawable/custom_seekbar_thumb"
+            android:splitTrack="false"
+            android:thumbOffset="0dp" />
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/black"
+        android:layout_marginBottom="5dp"/>
+
+    <TextView
+        android:id="@+id/tvHex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center" 
+        android:text="#000000000"
+        android:textSize="20sp"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:id="@+id/tvRGB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="#RGB(0 0 0)"
+        android:textSize="20sp"
+        android:textColor="@color/black"/>
+    
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ZATWIERDŹ"/>
+
+
+</LinearLayout>
