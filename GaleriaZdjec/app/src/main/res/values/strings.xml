@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GaleriaZdjec</string>
+    <string name="galeria_zdj">Galeria Zdjęć</string>
+    <string name="galeria_krajobraz_w">Galeria Krajobrazów</string>
+    <string name="nast_pne">NASTĘPNE</string>
+    <string name="poprzednie">POPRZEDNIE</string>
+</resources>
