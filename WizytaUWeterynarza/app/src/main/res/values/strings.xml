@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WizytaUWeterynarza</string>
+    <string name="imi_i_nazwisko_w_a_ciciela">Imię i nazwisko właściciela...</string>
+    <string name="wizyta_u_weterynarza">Wizyta u weterynarza</string>
+</resources>
