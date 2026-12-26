@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@color/beige">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/gra_w_ko_ci_0000000000"
+        android:background="@color/brown"
+        android:textColor="@color/white"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="35sp"/>
+
+    <Button
+        android:id="@+id/btnRzut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/rzu_ko_mi"
+        android:layout_gravity="center"
+        android:background="@color/chocolate"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:padding="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp">
+
+        <ImageView
+            android:id="@+id/iv1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="6dp" />
+
+        <ImageView
+            android:id="@+id/iv2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="6dp" />
+
+        <ImageView
+            android:id="@+id/iv3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="6dp" />
+
+        <ImageView
+            android:id="@+id/iv4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="6dp" />
+
+        <ImageView
+            android:id="@+id/iv5"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="6dp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvWynikLosowania"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wynik tego losowania: "
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:id="@+id/tvWynikGry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wynik gry: "
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="20sp"/>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/resetuj_wynik"
+        android:layout_gravity="center"
+        android:background="@color/chocolate"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:padding="10dp"/>
+
+</LinearLayout>
